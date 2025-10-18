@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Full-width Header: Logo left, Nav + Account right -->
+    <header class="header-container">
+        <div class="logo">
+            <span class="logo-text">BookNest</span>
+        </div>
+        <div class="header-right">
+            <ul class="nav-links">
+                <li><a href="#featured">Books</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+            <div class="account">
+                <a href="#">Sign In</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full-width Hero Section -->
+    <section class="hero-container">
+        <img src="images/1-acdd0904.jpg" alt="BookNest hero image">
+        <div class="hero-text">
+            <h1>Welcome to BookNest</h1>
+            <p>Step into BookNest, your local haven for books and stories. Explore timeless classics and new releases.
+            </p>
+            <button class="location-btn" onclick="getLocation()">Get Location</button>
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section id="featured" class="featured-books">
+        <h2>Featured Books</h2>
+        <div class="books-grid">
+            <div class="book-card">
+                <img src="images/book.jpg" alt="Book Title 1">
+                <h3>BLACK WOODS BLUE SKYS</h3>
+                <p>EWOYN IVEY</p>
+                <p class="price">$19.99</p>
+            </div>
+            <div class="book-card">
+                <img src="images/book2.jpg" alt="Book Title 2">
+                <h3>THE MERCHANT OF VENICE</h3>
+                <p>WILLIAM SHAKESPEARE</p>
+                <p class="price">$24.99</p>
+            </div>
+            <div class="book-card">
+                <img src="images/book3.jpg" alt="Book Title 3">
+                <h3>NORTH WOODS</h3>
+                <p>DANIEL MASON</p>
+                <p class="price">$14.99</p>
+            </div>
+            <div class="book-card">
+                <img src="images/book4.jpg" alt="Book Title 4">
+                <h3>THE SORROW STONE</h3>
+                <p>KARGI GISLASON</p>
+                <p class="price">$29.99</p>
+            </div>
+            <div class="book-card">
+                <img src="images/book5.jpg" alt="Book Title 5">
+                <h3>THE SECRET GARDEN</h3>
+                <p>TRANCES HODGSON</p>
+                <p class="price">$21.99</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>At BookNest, we believe that every story deserves a home. Our cozy bookstore is a warm corner for book
+            lovers,
+            dreamers, and storytellers alike. Whether you’re looking for your next great read or a quiet place to
+            reflect,
+            BookNest offers both — along with a friendly community that shares your love for books.</p>
+    </section>
+
+    <!-- Visit Us Section (Updated) -->
+    <section id="visit" class="visit">
+        <div class="visit-content">
+            <h2>Visit Us</h2>
+            <p>Come experience the warmth of BookNest in person!
+                Nestled in the heart of the city, our store offers shelves filled with stories waiting to be discovered.
+                Stay for a while — grab a coffee, meet fellow readers, and lose yourself in the pages.</p>
+            <a href="#" class="visit-btn" onclick="getLocation()">Find Us on Map</a>
+        </div>
+        <div class="visit-image">
+            <div class="slideshow">
+                <img src="images/bookshop.jpg" class="slide active" alt="BookNest Store 1">
+                <img src="images/bookshop2.jpg" class="slide" alt="BookNest Store 2">
+                <img src="images/bookshop3.jpg" class="slide" alt="BookNest Store 3">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 BookNest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function getLocation() {
+            const mapUrl = "https://www.google.com/maps/place/BookNest";
+            window.open(mapUrl, "_blank");
+        }
+    </script>
+</body>
+
+</html>
